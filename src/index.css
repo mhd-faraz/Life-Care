@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mulish:wght@400;700&display=swap');
+:root{--green:#0f4c3a;--mint:#eef6f1;--ink:#14261f;--red:#d64541;--wa:#128c4b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Mulish,sans-serif;background:var(--mint);color:var(--ink);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Baloo 2',sans-serif;line-height:1.2}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 6vw;background:var(--green)}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.logo b{display:block;font-size:1.8rem;font-weight:800;line-height:1}
+.logo small{font-size:1rem}
+nav a{color:#fff;margin-left:18px;text-decoration:none}
+section{padding:56px 6vw}
+h2{font-size:2rem;margin-bottom:20px;color:var(--green)}
+.hero{display:grid;grid-template-columns:2fr 1fr;gap:32px;align-items:center;min-height:75vh}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800;color:var(--green)}
+.hero p{margin:16px 0 24px;max-width:48ch}
+.cross{width:min(220px,60vw);aspect-ratio:1;justify-self:center;background:var(--red);clip-path:polygon(33% 0,67% 0,67% 33%,100% 33%,100% 67%,67% 67%,67% 100%,33% 100%,33% 67%,0 67%,0 33%,33% 33%);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.1)}}
+.btn{display:inline-block;padding:12px 22px;margin:4px 8px 4px 0;border-radius:30px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.wa{background:var(--wa)}
+button{font:inherit;cursor:pointer}
+.filters button{padding:8px 16px;margin:0 6px 10px 0;border:2px solid var(--green);border-radius:20px;background:none;color:var(--green)}
+.filters .on{background:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:#fff;padding:20px;border-radius:16px;border-top:6px solid var(--green);animation:pop .4s}
+.card span{font-size:2.4rem}
+.card a{color:var(--wa);font-weight:700}
+@keyframes pop{from{opacity:0;transform:scale(.9)}}
+iframe{width:100%;height:340px;border:0;border-radius:16px;margin:16px 0}
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding:40px 6vw 160px;background:var(--green);color:#fff}
+footer a{display:block;color:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:6;padding:13px 20px;border:0;border-radius:30px;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 4px 14px #0004}
+.chat-btn{bottom:80px;background:var(--green)}
+.chat{position:fixed;right:12px;bottom:12px;z-index:10;width:min(360px,calc(100vw - 24px));background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 40px #0005}
+.chat-head{display:flex;justify-content:space-between;padding:12px 16px;background:var(--green);color:#fff}
+.chat-head button{background:none;border:0;color:#fff}
+.log{height:min(340px,50vh);overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:88%;padding:8px 12px;border-radius:12px;background:var(--mint)}
+.msg.me{align-self:flex-end;background:#cdeedb}
+.msg a{display:block;color:var(--wa);font-weight:700}
+.chat form{display:flex;gap:6px;padding:8px}
+.chat input{flex:1;min-width:0;padding:10px;border:1px solid #bbb;border-radius:8px;font-size:16px}
+.chat small{display:block;padding:0 12px 10px;font-size:.75rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
